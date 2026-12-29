@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sierra — personalized skincare powered by science.">
+<meta name="theme-color" content="#ffcee9">
+<title>Sierra | Personalized Skincare</title>
+<link rel="stylesheet" href="./style.css">
+<link rel="preload" href="./assets/imgRectangle5.png" as="image">
+</head>
+<body>
+<header class="hero" id="top">
+  <img class="hero-photo" src="./assets/imgRectangle5.png" alt="Woman holding a pink skincare product" fetchpriority="high">
+  <nav class="nav" aria-label="Main navigation">
+    <a href="#top" class="brand" aria-label="Sierra home"><img src="./assets/imgGroup4.svg" alt="Sierra"></a>
+    <div class="nav-links" id="main-nav">
+      <a href="#your-skin">Your Skin</a><a href="#mission">Our Mission</a><a href="#favorites">Favourites</a><a href="#testimonials">Testimonials</a><a href="#faq">FAQs</a>
+    </div>
+    <button class="nav-cta" data-quiz>Get started</button>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
+  </nav>
+  <div class="hero-content">
+    <h1>Transform Your Skin. Unveil Your True Beauty.</h1>
+    <p>Personalized skincare powered by science. Nourish, protect &amp; glow with formulas designed just for you.</p>
+    <div class="hero-actions"><button class="button" data-quiz>Take the Skin Quiz</button><a class="button secondary" href="#favorites">Shop Products</a></div>
+  </div>
+</header>
+<main class="main">
+<section class="section how" id="your-skin">
+  <div class="section-intro how-intro"><h2>Your Skin Is Unique,<br>Your Routine Should Be Too</h2><p>We don’t believe in one-size-fits-all skincare. Take our quick skin quiz to discover a routine tailored to your skin type, concerns, and goals, all backed by science.</p></div>
+  <div class="steps">
+    <article class="step"><img src="./assets/imgFrame32.png" alt="Woman considering her skincare needs"><div class="step-copy"><h3>Answer a few quick questions</h3><p>Tell us about your skin type, lifestyle, and specific concerns. Our short quiz takes just minutes and helps us understand what your skin truly needs.</p></div></article>
+    <article class="step"><img src="./assets/imgFrame33.png" alt="Woman applying her skincare formula"><div class="step-copy"><h3>Get matched with your formula</h3><p>Based on your answers, we’ll recommend a personalized routine with ingredients selected to target your unique skin goals.</p></div></article>
+    <article class="step"><img src="./assets/imgFrame34.png" alt="Woman looking at her skin in a mirror"><div class="step-copy"><h3>See your skin results in weeks</h3><p>Consistency pays off. With your tailored routine, you’ll notice visible improvements in texture, tone, and hydration — often within just a few weeks.</p></div></article>
+  </div>
+  <button class="button how-button" data-quiz>Start Your Skin Quiz</button>
+</section>
+<section class="section science" id="science">
+  <div class="section-intro"><h2>Science Meets Nature</h2><p>Every formula is crafted by dermatologists using ingredients that are both clean and clinically proven. No parabens, no harsh chemicals — just skin-loving actives that deliver real results.</p></div>
+  <div class="benefits">
+    <div class="benefits-row"><article class="benefit small"><img class="benefit-photo" src="./assets/imgFrame17.jpg" alt=""><img class="benefit-icon" src="./assets/imgAcidSvgrepoCom1.svg" alt=""><div class="benefit-copy"><h3>Deep Hydration</h3><p>Locks in moisture and plumps the skin, keeping it supple and smooth.</p></div></article>
+    <article class="benefit large"><img class="benefit-photo" src="./assets/imgFrame18.jpg" alt=""><img class="benefit-icon" src="./assets/imgBrightDayMorningSvgrepoCom1.svg" alt=""><div class="benefit-copy"><h3>Brightening</h3><p>Evens skin tone, reduces the appearance of dark spots and redness.</p></div></article></div>
+    <div class="benefits-row"><article class="benefit large"><img class="benefit-photo" src="./assets/imgFrame19.jpg" alt=""><img class="benefit-icon" src="./assets/imgHammockAndManSvgrepoCom1.svg" alt=""><div class="benefit-copy"><h3>Calming</h3><p>Rich in antioxidants to soothe irritation and protect from environmental stress.</p></div></article>
+    <article class="benefit small"><img class="benefit-photo" src="./assets/imgFrame20.jpg" alt=""><img class="benefit-icon" src="./assets/imgSunFogSvgrepoCom1.svg" alt=""><div class="benefit-copy"><h3>Firming &amp; Repair</h3><p>Supports collagen production to reduce fine lines and boost elasticity.</p></div></article></div>
+  </div>
+</section>
+<section class="section mission" id="mission">
+  <div class="section-intro"><h2>The Skin-Deep Mission</h2><p>At the heart of everything we do is a simple belief — skincare should be deeper than surface-level beauty.</p></div>
+  <div class="mission-video"><video id="mission-film" src="./assets/mission-landscape.mp4" poster="./assets/mission-landscape-poster.jpg" data-landscape="./assets/mission-landscape.mp4" data-portrait="./assets/mission-portrait.mp4" data-landscape-poster="./assets/mission-landscape-poster.jpg" data-portrait-poster="./assets/mission-portrait-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Close-up of a woman slowly massaging moisturizing cream into her arm"></video><button class="video-toggle" aria-label="Pause mission video" title="Pause video">Ⅱ</button></div>
+</section>
+<section class="section favorites" id="favorites">
+  <div class="section-intro"><h2>Our Skincare Favorites</h2><p>Loved by thousands and recommended by experts —<br>explore our top-rated essentials.</p></div>
+  <div class="product-scroll" tabindex="0" aria-label="Skincare product carousel, scroll horizontally">
+    <div class="product-track">
+      <button class="product" data-product="Gentle Foaming Cleanser"><img class="product-photo" src="./assets/imgRectangle1.jpg" alt="Gentle Foaming Cleanser"><span class="product-caption">Gentle Foaming Cleanser<img src="./assets/imgArrowRight03.svg" alt=""></span></button>
+      <button class="product" data-product="Radiance Renewal Serum"><img class="product-photo" src="./assets/imgRectangle2.jpg" alt="Radiance Renewal Serum"><span class="product-caption">Radiance Renewal Serum<span class="arrow-padded"><img src="./assets/imgArrowRight03.svg" alt=""></span></span></button>
+      <button class="product" data-product="Deep Hydration Moisturizer"><img class="product-photo" src="./assets/imgRectangle3.jpg" alt="Deep Hydration Moisturizer"><span class="product-caption">Deep Hydration Moisturizer<img src="./assets/imgArrowRight03.svg" alt=""></span></button>
+      <button class="product" data-product="Overnight Repair Cream"><img class="product-photo" src="./assets/imgRectangle4.jpg" alt="Overnight Repair Cream"><span class="product-caption">Overnight Repair Cream<img src="./assets/imgArrowRight03.svg" alt=""></span></button>
+    </div>
+  </div>
+</section>
+<section class="section testimonials" id="testimonials">
+  <div class="section-intro"><h2>Real Results from Real People</h2><p>Read why our methods, processes and products are loved<br>by many around the world</p></div>
+  <div class="testimonials-window" aria-label="Customer testimonials">
+    <div class="testimonial-track">
+      <button type="button" class="testimonial testimonial-1" aria-expanded="false" aria-controls="quote-evelyn" aria-label="Read Evelyn T.'s testimonial"><img class="portrait" src="./assets/imgFrame1000005258.jpg" alt="Evelyn T."></button>
+      <button type="button" class="testimonial testimonial-2 active" aria-expanded="true" aria-controls="quote-amina" aria-label="Read Amina O.'s testimonial"><img class="portrait" src="./assets/imgFrame1000005259.jpg" alt="Amina O."></button>
+      <button type="button" class="testimonial testimonial-3" aria-expanded="false" aria-controls="quote-lizzie" aria-label="Read Lizzie P.'s testimonial"><img class="portrait" src="./assets/imgFrame1000005260.jpg" alt="Lizzie P."></button>
+      <div id="quote-evelyn" class="quote quote-1" hidden><strong>Evelyn T.</strong><span>The formula is light, clean, and powerful. I noticed a visible difference within a week — fewer breakouts and smoother texture.”</span></div>
+      <div id="quote-amina" class="quote quote-2"><strong>Amina O.</strong><span>I’ve tried countless products, but this is the first time my skin actually feels balanced and cared for. The glow is real!</span></div>
+      <div id="quote-lizzie" class="quote quote-3" hidden><strong>Lizzie P.</strong><span>Finally, a brand that understands sensitive skin! No irritation, just pure results. I’m hooked.</span></div>
+    </div>
+  </div>
+</section>
+<section class="section faq" id="faq">
+  <div class="section-intro"><h2>Frequently Asked Questions</h2><p>From ingredients to packaging, every detail reflects our promise to protect both your skin and the planet.</p></div>
+  <div class="faq-list">
+    <details open><summary>Are your products suitable for sensitive skin?<img src="./assets/imgArrowDown01.svg" alt=""></summary><p>From ingredients to packaging, every detail reflects our promise to protect both your skin and the planet.</p></details>
+    <details><summary>Are your products cruelty-free and vegan?<img src="./assets/imgArrowDown01.svg" alt=""></summary><p>Answer coming soon.</p></details>
+    <details><summary>Where are your products made?<img src="./assets/imgArrowDown01.svg" alt=""></summary><p>Answer coming soon.</p></details>
+    <details><summary>Do your products contain any artificial fragrances or dyes?<img src="./assets/imgArrowDown01.svg" alt=""></summary><p>Answer coming soon.</p></details>
+    <details><summary>How long before I start seeing results?<img src="./assets/imgArrowDown01.svg" alt=""></summary><p>Answer coming soon.</p></details>
+    <details><summary>Can I use your products if I’m already using a prescription treatment?<img src="./assets/imgArrowDown01.svg" alt=""></summary><p>Answer coming soon.</p></details>
+    <details><summary>Are your products safe to use during pregnancy or breastfeeding?<img src="./assets/imgArrowDown01.svg" alt=""></summary><p>Answer coming soon.</p></details>
+    <details><summary>Is the packaging recyclable?<img src="./assets/imgArrowDown01.svg" alt=""></summary><p>Answer coming soon.</p></details>
+  </div>
+</section>
+<section class="newsletter" id="newsletter">
+  <img class="newsletter-photo" src="./assets/imgFrame1000005359.png" alt="">
+  <div class="newsletter-content">
+    <h2>Get Glowing Tips, First Dibs &amp; Special Offers</h2>
+    <p>Personalized skincare powered by science. Nourish, protect, and glow with formulas designed just for you.</p>
+    <form class="newsletter-form"><input type="email" name="email" placeholder="Enter Your Email" aria-label="Enter your email" required><button class="button" type="submit">Subscribe</button></form>
+    <p class="form-feedback" role="status" hidden></p>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <img class="footer-photo" src="./assets/imgFrame56.jpg" alt="">
+  <div class="footer-nav"><a class="brand" href="#top" aria-label="Sierra home"><img src="./assets/imgGroup2.svg" alt="Sierra"></a>
+  <nav class="footer-links" aria-label="Footer navigation"><a href="#your-skin">How it works</a><a href="#mission">Our Mission</a><a href="#favorites">Favourites</a><a href="#testimonials">Testimonials</a><a href="#faq">FAQ</a></nav>
+  <div class="socials"><button data-social="Instagram" aria-label="Instagram"><img src="./assets/imgRiInstagramFill.svg" alt=""></button><button data-social="LinkedIn" aria-label="LinkedIn"><img src="./assets/imgMdiLinkedin.svg" alt=""></button><button data-social="Twitter" aria-label="Twitter"><img src="./assets/imgMdiTwitter.svg" alt=""></button></div></div>
+  <img class="footer-mark" src="./assets/imgGroup3.svg" alt="" aria-hidden="true">
+</footer>
+<dialog id="info-dialog" aria-labelledby="dialog-title">
+  <button class="close-dialog" aria-label="Close dialog">×</button><div id="dialog-body"><h2 id="dialog-title"></h2><div id="dialog-content"></div></div>
+</dialog>
+<script src="./script.js" defer></script>
+</body>
+</html>
