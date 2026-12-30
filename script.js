@@ -71,3 +71,42 @@ if('IntersectionObserver' in window){
   },{threshold:.15}).observe(video);
 }
 videoState();
+
+// Fixed hero navigation: reveal from the viewport's top edge on desktop.
+const headerNav=q('.nav'),heroSection=q('.hero');
+const touchHeader=matchMedia('(hover: none), (pointer: coarse)');
+const narrowHeader=matchMedia('(max-width: 700px)');
+let previousScrollY=Math.max(0,window.scrollY),pastHero=false,pointerAtTop=false,revealOnScrollUp=false;
+function syncHeader(){
+  const bottom=heroSection.getBoundingClientRect().bottom;
+  const below=bottom<=0;
+  if(below!==pastHero){pointerAtTop=false;revealOnScrollUp=false;pastHero=below}
+  const keyboardFocus=!!headerNav.querySelector(':focus-visible');
+  const menuOpen=nav.classList.contains('open');
+  const show=!below||pointerAtTop||revealOnScrollUp||keyboardFocus||menuOpen;
+  headerNav.classList.toggle('nav-hidden',!show);
+  headerNav.classList.toggle('nav-over-content',below&&show);
+}
+window.addEventListener('scroll',()=>{
+  const y=Math.max(0,window.scrollY);
+  if(touchHeader.matches||narrowHeader.matches){
+    if(y!==previousScrollY)revealOnScrollUp=y<previousScrollY;
+  }else revealOnScrollUp=false;
+  previousScrollY=y;
+  syncHeader();
+},{passive:true});
+window.addEventListener('pointermove',e=>{
+  if(e.pointerType!=='mouse'&&e.pointerType!=='pen')return;
+  if(!pastHero)return;
+  pointerAtTop=e.clientY<=headerNav.offsetHeight+8;
+  syncHeader();
+},{passive:true});
+document.documentElement.addEventListener('pointerleave',()=>{
+  pointerAtTop=false;
+  syncHeader();
+});
+headerNav.addEventListener('focusin',syncHeader);
+headerNav.addEventListener('focusout',()=>requestAnimationFrame(syncHeader));
+headerNav.addEventListener('click',()=>requestAnimationFrame(syncHeader));
+window.addEventListener('resize',syncHeader);
+syncHeader();
